@@ -44,7 +44,7 @@ ModalWindow {
                         id: seGroup
                         title: qsTr("Effect")
                         hint: qsTr("Aries SE Effect to use.")
-                        ObjAriesSeEffects {
+                        ObjAriesSEEffects {
                             id: seBox
                             member: "se"
                             title: seGroup.title
